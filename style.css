@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root { --navy:#101828; --indigo:#635BFF; --purple:#A78BFA; --ink:#172033; --muted:#667085; }
+html, body, [class*="css"] { font-family: Inter, sans-serif; }
+.stApp { background: #F8FAFC; color: var(--ink); }
+header[data-testid="stHeader"] { background: rgba(248,250,252,.92); }
+.block-container { max-width: 1440px; padding-top: 2rem; padding-bottom: 3rem; }
+[data-testid="stSidebar"] { background: #101828; }
+[data-testid="stSidebar"] * { color: #F8FAFC !important; }
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p { color:#D0D5DD !important; }
+h1,h2,h3 { color:#101828; letter-spacing:-.035em; }
+div[data-testid="stMetric"] { background:white; border:1px solid #EAECF0; border-radius:16px; padding:18px; box-shadow:0 3px 14px rgba(16,24,40,.04); }
+.stButton>button, .stFormSubmitButton>button { border-radius:11px; font-weight:600; min-height:42px; border:1px solid #D0D5DD; }
+.stButton>button[kind="primary"], .stFormSubmitButton>button[kind="primary"] { background:var(--indigo); border-color:var(--indigo); color:white; }
+.stTextInput input, .stTextArea textarea, .stSelectbox div[data-baseweb="select"] { border-radius:10px; }
+.aw-card { background:white; border:1px solid #EAECF0; border-radius:16px; padding:20px; box-shadow:0 4px 18px rgba(16,24,40,.035); margin-bottom:12px; }
+.aw-eyebrow { color:#635BFF; text-transform:uppercase; letter-spacing:.12em; font-size:11px; font-weight:800; }
+.aw-muted { color:#667085; }
+.aw-hero { background:linear-gradient(115deg,#101828 0%,#29265E 65%,#635BFF 100%); padding:30px; border-radius:20px; color:white; margin-bottom:22px; }
+.aw-hero h1 { color:white; margin:5px 0; }
+div[data-testid="stFileUploader"] { background:white; border:1px dashed #98A2B3; border-radius:14px; padding:12px; }
+@media(max-width:768px) {
+ .block-container { padding:1rem .8rem 2rem; }
+ .aw-hero { padding:22px 18px; border-radius:16px; }
+ h1 { font-size:1.8rem !important; }
+ [data-testid="stMetric"] { padding:12px; }
+ [data-testid="stSidebar"] { min-width:0; }
+}
